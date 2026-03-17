@@ -1,0 +1,71 @@
+{
+  "users": [
+    {
+      "id": 0,
+      "name": "Super Admin",
+      "email": "superadmin@example.com",
+      "password": "password",
+      "role": "Super Admin",
+      "createdDate": "2026-03-16T15:00:00.000Z"
+    },
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "password": "password",
+      "role": "Admin",
+      "createdDate": "2026-03-16T13:55:46.360Z"
+    },
+    {
+      "id": 2,
+      "name": "John Doe",
+      "email": "user@example.com",
+      "password": "password",
+      "role": "User",
+      "createdDate": "2026-03-16T13:55:46.360Z"
+    }
+  ],
+  "claims": [
+    {
+      "claimId": 1773669542854,
+      "userId": 2,
+      "policyNumber": "xdcvf",
+      "claimType": "Medical",
+      "claimAmount": 18,
+      "claimDate": "2026-03-16",
+      "description": "fcxbv",
+      "hospitalDetails": "cfvbv",
+      "bankDetails": "fcbv",
+      "status": "Pending",
+      "createdDate": "2026-03-16T13:59:02.854Z",
+      "remarks": ""
+    }
+  ],
+  "documents": [
+    {
+      "id": 1773669542854.5437,
+      "claimId": 1773669542854,
+      "filePath": "/uploads/claims/1773669542850-688285282-AD Field 3 2026 (1).png",
+      "fileName": "AD Field 3 2026 (1).png",
+      "uploadedDate": "2026-03-16T13:59:02.854Z"
+    }
+  ],
+  "chats": [
+    {
+      "id": 1773672869055,
+      "userId": 1,
+      "userName": "Admin User",
+      "query": "dvcx",
+      "response": "Hi Admin User, I didn't quite catch that. It looks like a typo! How can I assist you with your insurance or the InsureClaim Portal today?",
+      "timestamp": "2026-03-16T14:54:29.055Z"
+    },
+    {
+      "id": 1773672882106,
+      "userId": 1,
+      "userName": "Admin User",
+      "query": "need help",
+      "response": "Hello Admin User! I would be happy to help. What insurance or InsureClaim Portal questions can I assist you with today? (e.g., filing a claim, checking policy status, or portal navigation)",
+      "timestamp": "2026-03-16T14:54:42.106Z"
+    }
+  ]
+}
